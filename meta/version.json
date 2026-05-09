@@ -6,20 +6,21 @@
   "sources": [
     "Pokemon Showdown (base stats, abilities, types \u2014 already updated for Champions)",
     "Serebii.net Champions pages (move stats, PP, learnsets \u2014 scraped April 16 2026)",
-    "Serebii.net Champions updated attacks page (power/accuracy/effect changes)"
+    "Serebii.net Champions updated attacks page (power/accuracy/effect changes)",
+    "game8.co Pokemon-forms and movesets"
   ],
   "verification": {
     "description": "All data has been cross-referenced against Serebii's Champions pages. The championsVerified flag is true for all entries. Moves include an inChampions field \u2014 494 moves are available in Champions, 406 are not.",
     "stats": {
-      "pokemon_verified": 258,
-      "pokemon_total": 258,
+      "pokemon_verified": 263,
+      "pokemon_total": 263,
       "abilities_verified": 191,
       "abilities_total": 191,
       "moves_verified": 900,
       "moves_in_champions": 494,
       "moves_total": 900,
-      "learnsets_verified": 258,
-      "learnsets_total": 258
+      "learnsets_verified": 263,
+      "learnsets_total": 263
     },
     "moveCorrectionSummary": {
       "ppChanges": 399,
@@ -29,7 +30,7 @@
     }
   },
   "counts": {
-    "pokemon": 258,
+    "pokemon": 263,
     "movesInChampions": 494,
     "movesTotal": 900,
     "abilities": 191,

@@ -28530,11 +28530,281 @@
     "dexNumber": 479,
     "form": "Base",
     "championsVerified": true,
-    "source": "serebii-champions",
+    "source": "game8-pokemon-champions",
+    "moves": [
+      {
+        "name": "Charge"
+      },
+      {
+        "name": "Charge Beam"
+      },
+      {
+        "name": "Confuse Ray"
+      },
+      {
+        "name": "Dark Pulse"
+      },
+      {
+        "name": "Discharge"
+      },
+      {
+        "name": "Double Team"
+      },
+      {
+        "name": "Eerie Impulse"
+      },
+      {
+        "name": "Electric Terrain"
+      },
+      {
+        "name": "Electro Ball"
+      },
+      {
+        "name": "Electroweb"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Foul Play"
+      },
+      {
+        "name": "Helping Hand"
+      },
+      {
+        "name": "Hex"
+      },
+      {
+        "name": "Hyper Voice"
+      },
+      {
+        "name": "Light Screen"
+      },
+      {
+        "name": "Nasty Plot"
+      },
+      {
+        "name": "Night Shade"
+      },
+      {
+        "name": "Pain Split"
+      },
+      {
+        "name": "Poltergeist"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rising Voltage"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Spite"
+      },
+      {
+        "name": "Stored Power"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Thief"
+      },
+      {
+        "name": "Thunder"
+      },
+      {
+        "name": "Thunder Wave"
+      },
+      {
+        "name": "Thunderbolt"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Uproar"
+      },
+      {
+        "name": "Volt Switch"
+      },
+      {
+        "name": "Will-O-Wisp"
+      }
+    ],
+    "moveCount": 42
+  },
+  "Fan Rotom": {
+    "dexNumber": 479,
+    "form": "Fan",
+    "championsVerified": true,
+    "source": "game8-pokemon-champions",
     "moves": [
       {
         "name": "Air Slash"
       },
+      {
+        "name": "Charge"
+      },
+      {
+        "name": "Charge Beam"
+      },
+      {
+        "name": "Confuse Ray"
+      },
+      {
+        "name": "Dark Pulse"
+      },
+      {
+        "name": "Discharge"
+      },
+      {
+        "name": "Double Team"
+      },
+      {
+        "name": "Eerie Impulse"
+      },
+      {
+        "name": "Electric Terrain"
+      },
+      {
+        "name": "Electro Ball"
+      },
+      {
+        "name": "Electroweb"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Foul Play"
+      },
+      {
+        "name": "Helping Hand"
+      },
+      {
+        "name": "Hex"
+      },
+      {
+        "name": "Hyper Voice"
+      },
+      {
+        "name": "Light Screen"
+      },
+      {
+        "name": "Nasty Plot"
+      },
+      {
+        "name": "Night Shade"
+      },
+      {
+        "name": "Pain Split"
+      },
+      {
+        "name": "Poltergeist"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rising Voltage"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Spite"
+      },
+      {
+        "name": "Stored Power"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Thief"
+      },
+      {
+        "name": "Thunder"
+      },
+      {
+        "name": "Thunder Wave"
+      },
+      {
+        "name": "Thunderbolt"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Uproar"
+      },
+      {
+        "name": "Volt Switch"
+      },
+      {
+        "name": "Will-O-Wisp"
+      }
+    ],
+    "moveCount": 43
+  },
+  "Frost Rotom": {
+    "dexNumber": 479,
+    "form": "Frost",
+    "championsVerified": true,
+    "source": "game8-pokemon-champions",
+    "moves": [
       {
         "name": "Blizzard"
       },
@@ -28584,13 +28854,142 @@
         "name": "Hex"
       },
       {
-        "name": "Hydro Pump"
-      },
-      {
         "name": "Hyper Voice"
       },
       {
-        "name": "Leaf Storm"
+        "name": "Light Screen"
+      },
+      {
+        "name": "Nasty Plot"
+      },
+      {
+        "name": "Night Shade"
+      },
+      {
+        "name": "Pain Split"
+      },
+      {
+        "name": "Poltergeist"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rising Voltage"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Spite"
+      },
+      {
+        "name": "Stored Power"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Thief"
+      },
+      {
+        "name": "Thunder"
+      },
+      {
+        "name": "Thunder Wave"
+      },
+      {
+        "name": "Thunderbolt"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Uproar"
+      },
+      {
+        "name": "Volt Switch"
+      },
+      {
+        "name": "Will-O-Wisp"
+      }
+    ],
+    "moveCount": 43
+  },
+  "Heat Rotom": {
+    "dexNumber": 479,
+    "form": "Heat",
+    "championsVerified": true,
+    "source": "game8-pokemon-champions",
+    "moves": [
+      {
+        "name": "Charge"
+      },
+      {
+        "name": "Charge Beam"
+      },
+      {
+        "name": "Confuse Ray"
+      },
+      {
+        "name": "Dark Pulse"
+      },
+      {
+        "name": "Discharge"
+      },
+      {
+        "name": "Double Team"
+      },
+      {
+        "name": "Eerie Impulse"
+      },
+      {
+        "name": "Electric Terrain"
+      },
+      {
+        "name": "Electro Ball"
+      },
+      {
+        "name": "Electroweb"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Foul Play"
+      },
+      {
+        "name": "Helping Hand"
+      },
+      {
+        "name": "Hex"
+      },
+      {
+        "name": "Hyper Voice"
       },
       {
         "name": "Light Screen"
@@ -28674,7 +29073,283 @@
         "name": "Will-O-Wisp"
       }
     ],
-    "moveCount": 47
+    "moveCount": 43
+  },
+  "Mow Rotom": {
+    "dexNumber": 479,
+    "form": "Mow",
+    "championsVerified": true,
+    "source": "game8-pokemon-champions",
+    "moves": [
+      {
+        "name": "Charge"
+      },
+      {
+        "name": "Charge Beam"
+      },
+      {
+        "name": "Confuse Ray"
+      },
+      {
+        "name": "Dark Pulse"
+      },
+      {
+        "name": "Discharge"
+      },
+      {
+        "name": "Double Team"
+      },
+      {
+        "name": "Eerie Impulse"
+      },
+      {
+        "name": "Electric Terrain"
+      },
+      {
+        "name": "Electro Ball"
+      },
+      {
+        "name": "Electroweb"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Foul Play"
+      },
+      {
+        "name": "Helping Hand"
+      },
+      {
+        "name": "Hex"
+      },
+      {
+        "name": "Hyper Voice"
+      },
+      {
+        "name": "Leaf Storm"
+      },
+      {
+        "name": "Light Screen"
+      },
+      {
+        "name": "Nasty Plot"
+      },
+      {
+        "name": "Night Shade"
+      },
+      {
+        "name": "Pain Split"
+      },
+      {
+        "name": "Poltergeist"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rising Voltage"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Spite"
+      },
+      {
+        "name": "Stored Power"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Thief"
+      },
+      {
+        "name": "Thunder"
+      },
+      {
+        "name": "Thunder Wave"
+      },
+      {
+        "name": "Thunderbolt"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Uproar"
+      },
+      {
+        "name": "Volt Switch"
+      },
+      {
+        "name": "Will-O-Wisp"
+      }
+    ],
+    "moveCount": 43
+  },
+  "Wash Rotom": {
+    "dexNumber": 479,
+    "form": "Wash",
+    "championsVerified": true,
+    "source": "game8-pokemon-champions",
+    "moves": [
+      {
+        "name": "Charge"
+      },
+      {
+        "name": "Charge Beam"
+      },
+      {
+        "name": "Confuse Ray"
+      },
+      {
+        "name": "Dark Pulse"
+      },
+      {
+        "name": "Discharge"
+      },
+      {
+        "name": "Double Team"
+      },
+      {
+        "name": "Eerie Impulse"
+      },
+      {
+        "name": "Electric Terrain"
+      },
+      {
+        "name": "Electro Ball"
+      },
+      {
+        "name": "Electroweb"
+      },
+      {
+        "name": "Endure"
+      },
+      {
+        "name": "Facade"
+      },
+      {
+        "name": "Foul Play"
+      },
+      {
+        "name": "Helping Hand"
+      },
+      {
+        "name": "Hex"
+      },
+      {
+        "name": "Hydro Pump"
+      },
+      {
+        "name": "Hyper Voice"
+      },
+      {
+        "name": "Light Screen"
+      },
+      {
+        "name": "Nasty Plot"
+      },
+      {
+        "name": "Night Shade"
+      },
+      {
+        "name": "Pain Split"
+      },
+      {
+        "name": "Poltergeist"
+      },
+      {
+        "name": "Protect"
+      },
+      {
+        "name": "Rain Dance"
+      },
+      {
+        "name": "Reflect"
+      },
+      {
+        "name": "Rest"
+      },
+      {
+        "name": "Rising Voltage"
+      },
+      {
+        "name": "Round"
+      },
+      {
+        "name": "Shadow Ball"
+      },
+      {
+        "name": "Sleep Talk"
+      },
+      {
+        "name": "Snore"
+      },
+      {
+        "name": "Spite"
+      },
+      {
+        "name": "Stored Power"
+      },
+      {
+        "name": "Substitute"
+      },
+      {
+        "name": "Sunny Day"
+      },
+      {
+        "name": "Thief"
+      },
+      {
+        "name": "Thunder"
+      },
+      {
+        "name": "Thunder Wave"
+      },
+      {
+        "name": "Thunderbolt"
+      },
+      {
+        "name": "Trick"
+      },
+      {
+        "name": "Uproar"
+      },
+      {
+        "name": "Volt Switch"
+      },
+      {
+        "name": "Will-O-Wisp"
+      }
+    ],
+    "moveCount": 43
   },
   "Serperior": {
     "dexNumber": 497,
