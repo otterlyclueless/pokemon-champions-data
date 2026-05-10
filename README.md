@@ -16,15 +16,15 @@ Data is drawn from Showdown's open-source files and continuously refined by comm
 
 | Directory | Contents | Count |
 |-----------|----------|-------|
-| `pokemon/` | Roster, base stats, types, abilities | 258 |
-| `moves/` | Move database (type, power, category, effects) | 900 |
-| `abilities/` | Ability descriptions and effect data | 191 |
-| `items/` | Item effects and competitive usage notes | 583 |
-| `natures/` | Nature stat modifiers | 25 |
-| `learnsets/` | Which characters learn which moves | 258 |
-| `type-chart/` | 18x18 type effectiveness matrix | 18 |
-| `meta/` | Version info and data sources | - |
-| `mechanics/` | Game formula documentation and system guides | - |
+| `pokemon/` | Roster, base stats, types, abilities | 263   |
+| `moves/` | Move database (type, power, category, effects) | 900   |
+| `abilities/` | Ability descriptions and effect data | 191   |
+| `items/` | Item effects and competitive usage notes | 583   |
+| `natures/` | Nature stat modifiers | 25    |
+| `learnsets/` | Which characters learn which moves | 263   |
+| `type-chart/` | 18x18 type effectiveness matrix | 18    |
+| `meta/` | Version info and data sources | -     |
+| `mechanics/` | Game formula documentation and system guides | -     |
 
 The 258 playable characters include base forms, mega evolutions, and regional variants. Every form with distinct stats is represented as a separate entry.
 
